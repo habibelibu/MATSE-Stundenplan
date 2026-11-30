@@ -763,13 +763,13 @@ UID:7285c7001909f08044c2378e84a85184@matse-stundenplan
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Berlin:20261201T100000
 DTEND;TZID=Europe/Berlin:20261201T113000
-SUMMARY:Übung DB (B. Poniatowski)
+SUMMARY:(!) Übung DB (Eichhof)
 LOCATION:SW23/147
-DESCRIPTION:Deine Gruppe (2): DB (B. Poniatowski)\, Raum SW23/147\n\nAlle G
- ruppen:\nGruppe 1: STO (Heinrichs)\, Raum Hörsaal\nGruppe 2: DB (B. Ponia
- towski)\, Raum SW23/147\nGruppe 3: SWT (Mix)\, Raum S003\nGruppe 4: SWT (J
- . Poniatowski)\, Raum S004\n\nHauptraum laut Plan: Hörsaal RZ (Raum 304)\
- , Seffenter Weg 23
+DESCRIPTION:Deine Gruppe (2): DB (Eichhof)\, Raum SW23/147\n\nAlle Gruppen:
+ \nGruppe 1: STO (Heinrichs)\, Raum Hörsaal\nGruppe 2: DB (Eichhof)\, Raum
+  SW23/147\nGruppe 3: SWT (Mix)\, Raum S003\nGruppe 4: SWT (J. Poniatowski)
+ \, Raum S004\n\nHauptraum laut Plan: Hörsaal RZ (Raum 304)\, Seffenter We
+ g 23
 END:VEVENT
 BEGIN:VEVENT
 UID:8dfedef8161b0ead58c97e93f1ff7dd3@matse-stundenplan
@@ -789,13 +789,13 @@ UID:c15ee3815001e348744af659d80200fa@matse-stundenplan
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Berlin:20261201T141500
 DTEND;TZID=Europe/Berlin:20261201T154500
-SUMMARY:Übung STO (Dreßen)
+SUMMARY:(!) Übung STO (Dreßen)
 LOCATION:SW 23/147
-DESCRIPTION:Deine Gruppe (2): STO (Dreßen)\, Raum SW 23/147\n\nAlle Gruppe
- n:\nGruppe 1: DB (Eichhof)\, Raum Hörsaal\nGruppe 2: STO (Dreßen)\, Raum
-  SW 23/147\nGruppe 3: DB (B. Poniatowski)\, Raum S003\nGruppe 4: STO (Albr
- echt)\, Raum S004\n\nHauptraum laut Plan: Hörsaal RZ (Raum 304)\, Seffent
- er Weg 23
+DESCRIPTION:Achtung\, Raumänderung!\nDeine Gruppe (2): STO (Dreßen)\, Rau
+ m SW 23/147\n\nAlle Gruppen:\nGruppe 1: DB (Eichhof)\, Raum Hörsaal\nGrup
+ pe 2: STO (Dreßen)\, Raum SW 23/147\nGruppe 3: DB (Eichhof)\, Raum Hörsa
+ al\nGruppe 4: STO (Albrecht)\, Raum S004\n\nHauptraum laut Plan: Hörsaal 
+ RZ (Raum 304)\, Seffenter Weg 23
 END:VEVENT
 BEGIN:VEVENT
 UID:056a7e3b48a5f758f08d2f8680a280f0@matse-stundenplan
