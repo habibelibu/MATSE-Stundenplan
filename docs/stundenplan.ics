@@ -1177,26 +1177,26 @@ UID:bc95902f7975276694e07cc9523fbce1@matse-stundenplan
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Berlin:20270119T123000
 DTEND;TZID=Europe/Berlin:20270119T140000
-SUMMARY:Übung SWT (J. Poniatowski)
+SUMMARY:(!) Übung SWT (J. Poniatowski)
 LOCATION:SW 23/147
 DESCRIPTION:Deine Gruppe (2): SWT (J. Poniatowski)\, Raum SW 23/147\n\nAlle
   Gruppen:\nGruppe 1: SWT (Mix)\, Raum Hörsaal\nGruppe 2: SWT (J. Poniatow
  ski)\, Raum SW 23/147\nGruppe 3: STO (Albrecht)\, Raum S003\nGruppe 4: DB 
- (Eichhof)\, Raum S004\n\nHauptraum laut Plan: Hörsaal RZ (Raum 304)\, Sef
- fenter Weg 23
+ (B. Poniatowski)\, Raum S004\n\nHauptraum laut Plan: Hörsaal RZ (Raum 304
+ )\, Seffenter Weg 23
 END:VEVENT
 BEGIN:VEVENT
 UID:1378bd61ea8876c054a8730aa1d2068b@matse-stundenplan
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Berlin:20270119T141500
 DTEND;TZID=Europe/Berlin:20270119T154500
-SUMMARY:Übung STO (Dreßen)
+SUMMARY:(!) Übung STO (Dreßen)
 LOCATION:SW 23/147
-DESCRIPTION:Deine Gruppe (2): STO (Dreßen)\, Raum SW 23/147\n\nAlle Gruppe
- n:\nGruppe 1: DB (Eichhof)\, Raum Hörsaal\nGruppe 2: STO (Dreßen)\, Raum
-  SW 23/147\nGruppe 3: DB (B. Poniatowski)\, Raum S003\nGruppe 4: STO (Albr
- echt)\, Raum S004\n\nHauptraum laut Plan: Hörsaal RZ (Raum 304)\, Seffent
- er Weg 23
+DESCRIPTION:Achtung\, Raumänderung!\nDeine Gruppe (2): STO (Dreßen)\, Rau
+ m SW 23/147\n\nAlle Gruppen:\nGruppe 1: DB (B. Poniatowski)\, Raum Hörsaa
+ l\nGruppe 2: STO (Dreßen)\, Raum SW 23/147\nGruppe 3: DB (B. Poniatowski)
+ \, Raum Hörsaal\nGruppe 4: STO (Albrecht)\, Raum S004\n\nHauptraum laut P
+ lan: Hörsaal RZ (Raum 304)\, Seffenter Weg 23
 END:VEVENT
 BEGIN:VEVENT
 UID:264c8025e00d38ce52f1ecf003a43364@matse-stundenplan
