@@ -957,12 +957,12 @@ UID:8573466cb1792f2393346bbd1a1e4643@matse-stundenplan
 DTSTAMP:20000101T000000Z
 DTSTART;TZID=Europe/Berlin:20261215T141500
 DTEND;TZID=Europe/Berlin:20261215T154500
-SUMMARY:(!) Übung STO (Dreßen)
-LOCATION:SW 23/147
-DESCRIPTION:Achtung\, Raumänderung!\nDeine Gruppe (2): STO (Dreßen)\, Rau
- m SW 23/147\n\nAlle Gruppen:\nGruppe 1: DB (Eichhof)\, Raum Hörsaal\nGrup
- pe 2: STO (Dreßen)\, Raum SW 23/147\nGruppe 3: DB (B. Poniatowski)\, Raum
-  231\nGruppe 4: STO (Albrecht)\, Raum S004\n\nHauptraum laut Plan: Hörsaa
+SUMMARY:(!) Übung STO (Albrecht)
+LOCATION:Hörsaal
+DESCRIPTION:Achtung\, Raumänderung!\nDeine Gruppe (2): STO (Albrecht)\, Ra
+ um Hörsaal\n\nAlle Gruppen:\nGruppe 1: DB (Eichhof)\, Raum 147\nGruppe 2:
+  STO (Albrecht)\, Raum Hörsaal\nGruppe 3: DB (B. Poniatowski)\, Raum S004
+ \nGruppe 4: STO (Albrecht)\, Raum Hörsaal\n\nHauptraum laut Plan: Hörsaa
  l RZ (Raum 304)\, Seffenter Weg 23
 END:VEVENT
 BEGIN:VEVENT
